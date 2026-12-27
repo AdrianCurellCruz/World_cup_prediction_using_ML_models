@@ -15,7 +15,6 @@ The core deliverable is a fully interactive Streamlit application that simulates
 
 ## What Was Built
 
-Here is the updated section that explicitly mentions the model selection process, the evaluation of multiple models, and the justification for choosing Random Forest:
 
 
 
