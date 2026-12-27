@@ -428,11 +428,7 @@ def predict_match(home: str, away: str):
         proba = model.predict_proba(features)[0]
         return float(proba[1]), float(proba[0]), float(proba[2])
     
-    # ELO baseline fallback
-    dr = 0.2
-    ph = 1.0 / (10.0 ** (-elo_diff / 400.0) + 1.0)
-    pa = 1.0 - ph
-    return ph * (1 - dr), dr, pa * (1 - dr)
+   
 
 
 def simulate_match(home: str, away: str, allow_draw: bool = True):
